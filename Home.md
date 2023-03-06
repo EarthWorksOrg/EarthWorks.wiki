@@ -40,5 +40,8 @@ Earthworks is released via git. Below are the steps to obtain the Earthwork sour
   `./manage_externals/checkout_externals`. The checkout_externals script is a package manager that will populate the Earthworks directory with the relevant versions of each of the components along with the CIME infrastructure code.
 
 # Earthworks Build Instructions
+
 # Earthworks Run Instructions
+
 # Known Issues
+1. 
