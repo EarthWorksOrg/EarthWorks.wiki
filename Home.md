@@ -8,10 +8,10 @@ Earthworks is hosted in a separate space [EarthworksOrg](https://github.com/Eart
 
 # Earthworks supported configurations
 The following compsets are supported in Earthworks
-* FHS94
+* FHS94 - Held Suarez
 * FKESSLER
 * F2000 climo
-* QPC6
+* QPC6 - Aqua Planet
 * Fully Coupled 
 
 # Software Requirements
