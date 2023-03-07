@@ -7,5 +7,5 @@
   * [Setup, Build, and Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki/Setup,-Build-and-Run-Instructions)
     * [Configuration setting for Earthwork compsets](https://github.com/EarthWorksOrg/EarthWorks/wiki/Configuration-setting-for-compsets)
   * [Automated Setup, Build, and Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki/Automated-Setup,-Build,-and-Run-Instructions)
-  * [Known Issues](https://github.com/EarthWorksOrg/EarthWorks/wiki#known-issues)
+  * [Known Issues](https://github.com/EarthWorksOrg/EarthWorks/wiki/Known-Issues)
 
