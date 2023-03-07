@@ -3,7 +3,7 @@ EarthWorks
 # Earthworks Documentation
 Earthworks is a collaborative project between Colorado State University (CSU), National Center for Atmospheric Research (NCAR), and Others. Earthworks is based on [cesm2_3_beta08](https://github.com/ESCOMP/CESM/tree/cesm2_3_beta08). 
 
-# Earthworks Repository Structure
+# Repository Structure
 Earthworks is hosted in a separate space [EarthworksOrg](https://github.com/EarthWorksOrg). Current release of Earthworks is based on [cesm2_3_beta08](https://github.com/ESCOMP/CESM/tree/cesm2_3_beta08) tag. 
 
 # Earthworks supported configurations
@@ -21,9 +21,9 @@ EarthWorks supports a set of CESM compsets of increasing complexity and realism.
 * **Fully Coupled**:  CAM-MPAS Atmosphere 32 layers / MPAS Ocean / MPAS Sea ice on identical icosahedral grids; plus CTSM land,  and stub runoff, glacier, and wave components. Initial condition is a Jan 1 atmosphere, and ocean and sea ice restarts from one year into a spin up from rest and Levitus climatology.
 
 
-# Earthworks Build Instructions
+# Build Instructions
 
-# Earthworks Run Instructions
+# Run Instructions
 
 # Known Issues
 1. 
