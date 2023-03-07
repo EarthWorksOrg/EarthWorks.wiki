@@ -1,6 +1,5 @@
   * [Home](https://github.com/EarthWorksOrg/EarthWorks/wiki)
   * [Submit Issues](https://github.com/EarthWorksOrg/EarthWorks/issues)
-  * [Earthworks Documentation](https://github.com/EarthWorksOrg/EarthWorks/wiki#earthworks-documentation)
   * [Earthworks Repository Structure](https://github.com/EarthWorksOrg/EarthWorks/wiki#earthworks-repository-structure)
   * [Earthworks supported configurations](https://github.com/EarthWorksOrg/EarthWorks/wiki/Earthworks-Supported-Configurations)
   * [Software Requirements](https://github.com/EarthWorksOrg/EarthWorks/wiki/Software-Requirements)
