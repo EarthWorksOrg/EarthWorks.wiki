@@ -7,3 +7,25 @@
 | QPC6  | `./xmlchange  CAM_CONFIG_OPTS="-dyn mpas -analytic_ic" ` |
 | F2000climo  | `./xmlchange CAM_CONFIG_OPTS=-dyn mpas `  |
 | FullyCoupled  | `./xmlchange CAM_CONFIG_OPTS="-dyn mpas" `  |
+
+## Additional Configuration Changes
+### FHS94
+```
+
+```
+### FKESSLER
+```
+
+```
+### F2000climo
+```
+
+```
+### QPC6-Aquaplanet
+```
+
+```
+### Fully Coupled
+```
+
+```
