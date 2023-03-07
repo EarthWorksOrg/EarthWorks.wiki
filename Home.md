@@ -1,7 +1,7 @@
 EarthWorks
 
 # Earthworks Documentation
-Earthworks is a collaborative project between Colorado State University (CSU), National Center for Atmospheric Research (NCAR), and Others. Earthworks is based on [cesm2_3_beta08](https://github.com/ESCOMP/CESM/tree/cesm2_3_beta08). 
+Earthworks is a collaborative project between Colorado State University (CSU), National Center for Atmospheric Research (NCAR), and Others. Earthworks is based on [cesm2_3_beta09](https://github.com/ESCOMP/CESM/tree/cesm2_3_beta09). 
 
 # Contents
   * [Submit Issues](https://github.com/EarthWorksOrg/EarthWorks/issues)
