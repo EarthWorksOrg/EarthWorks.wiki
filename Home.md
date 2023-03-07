@@ -20,7 +20,7 @@ EarthWorks supports a set of CESM compsets of increasing complexity and realism.
 
 * **Fully Coupled**:  CAM-MPAS Atmosphere 32 layers / MPAS Ocean / MPAS Sea ice on identical icosahedral grids; plus CTSM land,  and stub runoff, glacier, and wave components. Initial condition is a Jan 1 atmosphere, and ocean and sea ice restarts from one year into a spin up from rest and Levitus climatology.
 
-# [Setup, Build, and Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki/Setup,-Build-and-Run-Instructions)
+*[Setup, Build, and Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki/Setup,-Build-and-Run-Instructions)
 
 # Known Issues
 1. 
