@@ -5,7 +5,6 @@
   * [Earthworks supported configurations](https://github.com/EarthWorksOrg/EarthWorks/wiki#earthworks-supported-configurations)
   * [Software Requirements](https://github.com/EarthWorksOrg/EarthWorks/wiki/Software-Requirements)
   * [Obtaining code](https://github.com/EarthWorksOrg/EarthWorks/wiki/Obtaining-code)
-  * [Build Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki#earthworks-build-instructions)
-  * [Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki#earthworks-run-instructions)
+  * [Setup, Build, and Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki/Setup,-Build-and-Run-Instructions)
   * [Known Issues](https://github.com/EarthWorksOrg/EarthWorks/wiki#known-issues)
 
