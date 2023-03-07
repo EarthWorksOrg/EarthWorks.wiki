@@ -6,7 +6,7 @@ Earthworks is a collaborative project between Colorado State University (CSU), N
 **Please reach out to us with questions/issues through [GitHub Issues](https://github.com/EarthWorksOrg/EarthWorks/issues)**
 
 # Contents
-  * [Submit Issues](https://github.com/EarthWorksOrg/EarthWorks/issues)
+  * [Submit Question and Issues](https://github.com/EarthWorksOrg/EarthWorks/issues)
   * [Earthworks Documentation](https://github.com/EarthWorksOrg/EarthWorks/wiki#earthworks-documentation)
   * [Earthworks Repository Structure](https://github.com/EarthWorksOrg/EarthWorks/wiki#earthworks-repository-structure)
   * [Earthworks supported configurations](https://github.com/EarthWorksOrg/EarthWorks/wiki/Earthworks-Supported-Configurations)
