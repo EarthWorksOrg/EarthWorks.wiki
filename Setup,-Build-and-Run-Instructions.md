@@ -26,7 +26,7 @@ cime/scripts/create_newcase --compset FHS94 --res mpasa060_mpasa060 --case /glad
 cd /glade/scratch/$USER/test.FHS94.mpasa060.che.intel
 ```
 * You can change the configuration options using the `xmlchange` utility provided by the CIME infrastructure
-* Change the CAM_CONFIG_OPTS based on your case. Please refer the table below for the options supported in Earthworks
+* Change the CAM_CONFIG_OPTS based on your case. Please refer the table below for the example options supported in Earthworks
 
 | Case  | Option  |
 |---|---|
@@ -34,7 +34,12 @@ cd /glade/scratch/$USER/test.FHS94.mpasa060.che.intel
 | FKESSLER  | `./xmlchange CAM_CONFIG_OPTS="-nadv_tt 6 -chem none -phys kessler -nlev 26 -dyn mpas --analytic_ic" ` |
 | QPC6  | `./xmlchange  CAM_CONFIG_OPTS="-dyn mpas -analytic_ic" ` |
 | F2000climo  | `./xmlchange CAM_CONFIG_OPTS=-dyn mpas ./xmlchange LND_DOMAIN_FILE=domain.lnd.mpasa<res>_gx1v7.201215.nc`  |
-| FullyCoupled  | ` `  |
+| FullyCoupled  | `./xmlchange CAM_CONFIG_OPTS="-dyn mpas" `  |
+
+* After successfully changing the desired CAM_CONFIG_OPTS, a few other config options needs to be changed based on the case. Please refer to our scripts [here](https://github.com/NCAR/Earthworks_scripts) for the complete list.
+* Run `./case.setup` to setup the case
+* Run `./case.build` to build the case
+* And finally `./case.submit` to run the case
 
  
 
