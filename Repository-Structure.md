@@ -1,0 +1,2 @@
+# Repository Structure
+Earthworks is hosted in a separate space [EarthworksOrg](https://github.com/EarthWorksOrg). Current release of Earthworks is based on [cesm2_3_beta08](https://github.com/ESCOMP/CESM/tree/cesm2_3_beta08) tag.
