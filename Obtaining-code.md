@@ -6,8 +6,7 @@ Earthworks is released via git. Below are the steps to obtain the Earthwork sour
 
 2. By default, the above git clone points to the main branch or current release branch/tag of Earthworks. To checkout other tags use the following commands (where \<ref\> can be substituted for any appropriate branch or tag name)
 
-  - `cd my_earthworks_sandbox`
-  - `git checkout \<ref\>`
+  - `cd my_earthworks_sandbox; git checkout \<ref\>`
   - Or add `-b \<ref\>` to your `git clone` command
 
 3. Run the script manage_externals/checkout_externals.
