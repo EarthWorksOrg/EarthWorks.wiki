@@ -8,7 +8,7 @@ Earthworks is a collaborative project between Colorado State University (CSU), N
 ## Contents
   * [Software Requirements](https://github.com/EarthWorksOrg/EarthWorks/wiki/Software-Requirements)
   * [Obtaining code](https://github.com/EarthWorksOrg/EarthWorks/wiki/Obtaining-code)
-  * [EarthWorks Inputdata](https://github.com/EarthWorksOrg/EarthWorks/wiki/EarthWorks-Inputdata)
+  * [EarthWorks Input Data](https://github.com/EarthWorksOrg/EarthWorks/wiki/EarthWorks-Input-Data)
   * [Known Issues](https://github.com/EarthWorksOrg/EarthWorks/wiki/Known-Issues)
   * [Earthworks supported configurations](https://github.com/EarthWorksOrg/EarthWorks/wiki/Earthworks-Supported-Configurations)
   * [Setup, Build, and Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki/Setup,-Build-and-Run-Instructions)
