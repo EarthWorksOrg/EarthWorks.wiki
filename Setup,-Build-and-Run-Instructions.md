@@ -27,6 +27,10 @@ Here is an example command to create a new case (named `test.FHS94.mpasa060.che.
 ```
 cime/scripts/create_newcase --run-unsupported --driver nuopc --project <PROJECT_KEY> --input-dir /glade/campaign/univ/ucsu0085/inputdata --compiler intel --compset FHS94 --res mpasa060_mpasa060 --case /glade/scratch/$USER/test.FHS94.mpasa060.che.intel --pecount 36
 ```
+- GPU Flags
+```
+cime/scripts/create_newcase --run-unsupported --driver nuopc --project <PROJECT_KEY> --input-dir /glade/campaign/univ/ucsu0085/inputdata --compiler intel --compset FHS94 --res mpasa060_mpasa060 --case /glade/scratch/$USER/test.FHS94.mpasa060.che.intel --pecount 36 --ngpus-per-node 4 --gpu-type a100 --gpu-offload openacc
+```
 
 2. Successful run of the above command will create the case in the specified location (`/glade/scratch/$USER`). 
 3. Go to the directory where your case was created: `cd /glade/scratch/$USER/test.FHS94.mpasa060.che.intel`
