@@ -1,4 +1,4 @@
-For simplicity, we have written a few scripts to automate the setup, build, and run of all five supported compsets in Earthworks on Cheyenne and Derecho: [Earthworks scripts](https://github.com/NCAR/Earthworks_scripts/)
+For simplicity, we have written a few scripts to automate the setup, build, and run of all five supported compsets in Earthworks on Cheyenne and Derecho: [Earthworks scripts repo](https://github.com/NCAR/Earthworks_scripts/)
 * Cheyenne specific scripts are present in [EWv1_CreateBuildRun](https://github.com/NCAR/Earthworks_scripts/tree/main/EWv1_CreateBuildRun)
 * Derecho specific scripts are present in [EWv2_CreateBuildRun](https://github.com/NCAR/Earthworks_scripts/tree/main/EWv2_CreateBuildRun)
 
@@ -14,7 +14,8 @@ Example basic usage:
 ```
 ./<script_name> --srcroot <path_to_earthworks_src_dir> --casedir <path_to_create_case_in>
 ```
-* Use `./<script_name> --help` to see other options the scripts support.
+
+Use `./<script_name> --help` to see other options the scripts support.
 
 ## Changing resolution, compiler, and tasks
 You can control these either with arguments when calling the script or by editing the script directly. Note that arguments take precedence over code edits.
