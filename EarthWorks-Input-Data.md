@@ -5,3 +5,4 @@ The input data is located at "/glade/campaign/univ/ucsu0085/inputdata" on NCAR's
 If you have a [Globus](https://www.globus.org/) Account please try using our Globus Collection: [EarthWorks Input Data](https://app.globus.org/file-manager?origin_id=a27b4468-d394-4845-8e10-040f126bbc47&origin_path=%2F).
 
 Otherwise, please reach out to the EarthWorks team by raising an [Issue](https://github.com/EarthWorksOrg/EarthWorks/issues) to obtain a copy for your own machine.
+

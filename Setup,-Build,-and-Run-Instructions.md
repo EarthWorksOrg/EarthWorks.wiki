@@ -3,8 +3,8 @@ First, follow steps in [Obtaining source code](https://github.com/EarthWorksOrg/
 After obtaining the code, creating a case in EarthWorks generally involves a command like:
 
 ```bash
-cime/scripts/create_newcase --run-unsupported  --project <project_key> --input-dir </path/to/EWInputdata> \
---compiler <compiler_name> --res <resolution_name> --compset <compset_name>  \
+cime/scripts/create_newcase --run-unsupported --project <project_key> --input-dir </path/to/EWInputdata> \
+--compiler <compiler_name> --res <resolution_name> --compset <compset_name> \
 --case </path/to/CASENAME> <GPU_FLAGS>
 ```
 
@@ -25,20 +25,22 @@ Please refer to the table below for possible values for other options while crea
 
 | Option                     | FHS94                                                                      | FKESSLER                                                                   | F2000Climo                                                                 | QPC6                                                                       | Fully Coupled                                                      |
 | -------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| --compset <compset_name>   | FHS94                                                                      | FKESSLER                                                                   | F2000climo                                                                 | QPC6                                                                       | 2000_CAM60_CLM50%SP_MPASSI_MPASO_SROF_SGLC_SWAV                    |
-| --res <resolution_name>    | mpasa120_mpasa120, mpasa060_mpasa060, mpasa030_mpasa030, mpasa015_mpasa015 | mpasa120_mpasa120, mpasa060_mpasa060, mpasa030_mpasa030, mpasa015_mpasa015 | mpasa120_mpasa120, mpasa060_mpasa060, mpasa030_mpasa030, mpasa015_mpasa015 | mpasa120_mpasa120, mpasa060_mpasa060, mpasa030_mpasa030, mpasa015_mpasa015 | mpasa120_oQU120, mpasa060_oQU060, mpasa030_oQU030, mpasa015_oQU015 |
+| --compset <compset_name>   | FHS94                                                                      | FKESSLER                                                                   | F2000climo                                                                 | QPC6                                                                       | 2000\_CAM60\_CLM50%SP\_MPASSI\_MPASO\_SROF\_SGLC\_SWAV                    |
+| --res <resolution_name>    | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_oQU120, mpasa060\_oQU060, mpasa030\_oQU030, mpasa015\_oQU015 |
 | --compiler <compiler_name> | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                            |
 
-**NOTE:** FullyCoupled requires the compset's long_name when creating a case/test.
+**NOTE:** FullyCoupled requires the compset's long\_name when creating a case/test.
 
 # Example case creation
 Here is an example command to create a case (named `test.FHS94.mpasa060.intel`) that will build the FHS94 compset for CPUs-only using the Intel compilers and will run on the 60km MPAS-A grid using 1 node of Derecho.
 
 1. From within your EarthWorks clone run this command:
-```
+
+```bash
 cime/scripts/create_newcase --run-unsupported --driver nuopc --project <PROJECT_KEY> --input-dir /glade/campaign/univ/ucsu0085/inputdata \
 --compiler intel --compset FHS94 --res mpasa060_mpasa060 --case /glade/scratch/derecho/$USER/test.FHS94.mpasa060.intel --pecount 128
 ```
+
 2. If the `create_newcase` command is successful, it will create the case in the specified location (`/glade/scratch/derecho/$USER`). 
 3. Go to the directory where your case was created: `cd /glade/scratch/derecho/$USER/test.FHS94.mpasa060.intel`
 4. You can change the configuration options using the `xmlchange` utility provided by the CIME infrastructure and by editing the `user_nl_${component}` files.
@@ -46,3 +48,4 @@ cime/scripts/create_newcase --run-unsupported --driver nuopc --project <PROJECT_
 5. Run `./case.setup` to setup the case
 6. Run `./case.build` to build the case
 7. And finally `./case.submit` to run the case
+
