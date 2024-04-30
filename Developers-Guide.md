@@ -1,5 +1,34 @@
 # EarthWorks Developers' Guide
 
+## Table of Contents
+
+* [Table of Contents](#table-of-contents)
+* [Roles and Responsibilities](#roles-and-responsibilities)
+  * [Contributor](#contributor)
+  * [Developer](#developer)
+  * [Reviewer](#reviewer)
+  * [GitHub Maintainer](#github-maintainer)
+  * [Leadership](#leadership)
+* [Important Concepts](#important-concepts)
+  * [Repositories and Externals](#repositories-and-externals)
+    * [Externals](#externals)
+    * [EarthWorks Externals](#earthworks-externals)
+  * [Tags](#tags)
+    * [Tags in EarthWorksOrg/EarthWorks](#tags-in-earthworksorg/earthworks)
+    * [Tags in EW Externals](#tags-in-ew-externals)
+    * [Release Tags](#release-tags)
+* [Testing Requirements (Developer)](#testing-requirements-(developer))
+  * [Minimal Testing](#minimal-testing)
+  * [Verification Testing](#verification-testing)
+* [Workflows](#workflows)
+  * [Changes to submit](#changes-to-submit)
+  * [Submit an Issue](#submit-an-issue)
+  * ["Run up the chain"](#"run-up-the-chain")
+  * [Release Workflow](#release-workflow)
+* [Other Concepts](#other-concepts)
+  * [GitHub](#github)
+    * [GitHub Labels](#github-labels)
+
 ## Roles and Responsibilities
 
 ### Contributor
@@ -119,8 +148,7 @@ A release or some other changes may require **Verification Testing** (at discret
 
 ## Workflows
 
-### Developer: Changes to submit
-<!--- Text to explain SVG --->
+### Changes to submit
 If you have some changes to submit, the zeroth step is figuring out which repository your changes go into. If you are unsure, start talking with other EarthWorks Developers to determine which repository your changes belong in. The rest of this section assumes your changes will go into an EarthWorksOrg fork of the repo, and refers to this repo as `{R}`.
 
 Rarely, if your change are only specific to the main model repository, you can just open a PR in the main model repository. Examples of such changes include editing the meta documents like README.md or changing an Externals.cfg entry to use a new version (especially for non-EW externals).
@@ -149,8 +177,9 @@ However, if the answer to the first question is "no," then the process involves:
 7. once approved, working with the Maintainer to ensure your changes "run up the chain" of repos.
 
 See picture which should help determine process.
+<!--- SVG to put with text --->
 
-### Anyone: Submit an Issue
+### Submit an Issue
 If you notice a problem please open an Issue in the main model repository: [create a new Issue in EWOrg/EW](https://github.com/EarthWorksOrg/EarthWorks/issues/new/choose). We hope that a good Issue contains:
 - A summary line describing the issue and context in brief
 - A description that tries to answer the questions:
@@ -161,7 +190,8 @@ If you notice a problem please open an Issue in the main model repository: [crea
 
 This should trigger a discussion amongst the EarthWorks team of the problem which results in a decision of whether to address the issue (and hopefully how to address as well). A member of the EarthWorks team will then take on the Issue and will be responsible for working on changes and submitting them by the PR process (see [Changes to submit](https://github.com/EarthWorksOrg/EarthWorks/wiki/Developers-Guide#developer-changes-to-submit)).
 
-### Maintainer: "Run up the chain"
+### "Run up the chain"
+Maintainer-specific.
 
 Once a PR in an EarthWorks external has been accepted, there should be other related PRs in the "over-repos" that use the external. Those PRs contain some entry in Externals.cfg that has so far pointed to a branch in the developer's fork of the external. It's the maintainer's responsibility to:
 1. Ensure changes are merged to the correct branch in the external (and pushed to GH). Typically develop branch of the external.
