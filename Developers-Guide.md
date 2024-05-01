@@ -51,8 +51,15 @@ There are also three EW externals that are wholly unique: [EarthWorksOrg/mpas-fr
 ### Upsteam Synching
 <!--- Define when/why we synch with upstream repos --->
 
+The upstream repositories have their own development teams and priorities that may or may not be helpful to EarthWorks. For EarthWorks, we try to keep our forks as close to their upstreams as is "reasonably possible." When we synch is loosely defined on purpose. We may not always want the upstream changes, but we typically synch our EW externals with their upstreams whenever a new ESCOMP/CESM beta tag is released.
+
 ### Branches
 <!--- Explain the branches present in EWOrg Repos --->
+The most important branches in all EarthWorksOrg repos are the **main** and **development** branches. They may look slightly different (depending on if the repo is an external or the main model) but they serve two distinct purposes. The development branch exists for collaboration between the developers. The development branch is where new features are merged and testing is done to ensure the desired features are maintained. The main branch exists for users and is only updated by "releases" to ensure only (somewhat) stable code is fetched by default.
+
+In the EarthWorks repo, the names are somewhat obvious: `main` is the main branch and `develop` is the development branch.
+
+In EW externals, though, the main branch is always `ew-main` and the development branch is always `ew-develop`. This is a practice in EarthWorks to help ensure that we don't easily confuse our work and development with that going on in the upstream repos.
 
 ### Tags
 <!--- Explain the tagging schema for EarthWorks, EW externals, and release tags for both --->
@@ -194,13 +201,43 @@ Once a PR in an EarthWorks external has been accepted, there should be other rel
 <!--- TODO: Picture of workflow here --->
 
 ### Release Workflow
-<!--- TODO :  Text to explain SVG --->
+
+As mentioned in [Branches](#branches), releases are how we update our main branches in our EarthWorksOrg repositories.
+
+Currently this process involves several people interacting to ensure the required steps are done.
+
+The release process begins when EarthWorks Leadership identify that a release is needed. This could be for various reasons, but is at least when "enough" development has happened and the EarthWorks team is eager to make the new features accessible to users.
+
+Leadership will then call or create the Release Team who will be responsible for handling the release. This team should include multiple people, but will at least include the GitHub Maintainer.
+
+After forming the release team, it is up to the Maintainer to ready the EarthWorksOrg repos for release. (This is where release candidate branches would be made and PR(s) to track the release.)
+
+Then as the release begins, the Release Team will perform a few tasks in parallel:
+- Performing "Release Testing" and iterate on problems found to ensure quality
+- Update documentation (wiki, presentations, etc)
+- With Leadership, draft and revise Release Notes to communicate about the release
+
+Then after sufficient testing and documenting, Leadership and Release Team will approve the release. At this point the Maintainer will go through the EarthWorksOrg repos merging the release onto the main branch, tagging the merge with a release tag, pushing the main branch and tag to GitHub, and ensuring that over-repos use the release tags (run release tags "up the chain").
+
+At this point Leadership and the Release Team can post the Release Notes and make some sort of announcement.
+
+The Maintainer will also need to "start a new dev cycle." Since the release should have incremented the Major or Minor version number (unless this is a "patch release"), new tags are needed on the develop branch. At this point, we also haven't ensured that any changes made by the Release Team have made their way onto the develop branch. After the release tags are made, the Maintainer should (in each repo) merge the main branch into the develop branch, create the new `{pre}{X}.{Y}.000` tag, run these new tags "up the chain" of repos, and push the develop branch and tag to GitHub. 
+
 See picture
+<!--- TODO: Add SVG here --->
 
 ## Other Concepts
 
 ### Glossary-ish
 <!--- Explain any terms specific to this guide --->
+
+**EW** - Shorthand for EarthWorks.
+
+**EWOrg** - Shorthand for EarthWorksOrg, the GitHub organization used to manage the code of the EarthWorks project.
+
+**main model repository** - The EarthWorks source code at the top-level. Specifically this refers to the GitHub repo [EarthWorksOrg/EarthWorks](https://github.com/EarthWorksOrg/EarthWorks). Something is typically considered "merged into the main model repository" if it is in at least the develop branch of this repository. Sometimes also "EWOrg/EW."
+
+**over-repo** - From the perspective of an external, an over-repo is the source code that uses the external. E.g. the EarthWorks repo is the over-repo of ccs_configs and cime (and others...), the over-repo of CLUBB and MPAS-A is CAM.
 
 ### GitHub Labels
 Coming soon...
