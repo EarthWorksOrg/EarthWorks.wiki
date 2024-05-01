@@ -3,68 +3,56 @@
 ## Table of Contents
 
 * [Table of Contents](#table-of-contents)
-* [Roles and Responsibilities](#roles-and-responsibilities)
-  * [Contributor](#contributor)
-  * [Developer](#developer)
-  * [Reviewer](#reviewer)
-  * [GitHub Maintainer](#github-maintainer)
-  * [Leadership](#leadership)
-* [Important Concepts](#important-concepts)
-  * [Repositories and Externals](#repositories-and-externals)
-    * [Externals](#externals)
-    * [EarthWorks Externals](#earthworks-externals)
+* [Repositories and Externals](#repositories-and-externals)
+  * [Externals](#externals)
+  * [EarthWorks Externals](#earthworks-externals)
+  * [Upsteam Synching](#upsteam-synching)
+  * [Branches](#branches)
   * [Tags](#tags)
     * [Tags in EarthWorksOrg/EarthWorks](#tags-in-earthworksorg/earthworks)
     * [Tags in EW Externals](#tags-in-ew-externals)
     * [Release Tags](#release-tags)
-* [Testing Requirements (Developer)](#testing-requirements-(developer))
+* [Testing Requirements](#testing-requirements)
   * [Minimal Testing](#minimal-testing)
   * [Verification Testing](#verification-testing)
 * [Workflows](#workflows)
-  * [Changes to submit](#changes-to-submit)
   * [Submit an Issue](#submit-an-issue)
+  * [Changes to submit](#changes-to-submit)
   * ["Run up the chain"](#"run-up-the-chain")
   * [Release Workflow](#release-workflow)
 * [Other Concepts](#other-concepts)
-  * [GitHub](#github)
-    * [GitHub Labels](#github-labels)
+  * [Glossary-ish](#glossary-ish)
+  * [GitHub Labels](#github-labels)
+  * [Roles and Responsibilities](#roles-and-responsibilities)
+    * [Contributor](#contributor)
+    * [Developer](#developer)
+    * [Reviewer](#reviewer)
+    * [GitHub Maintainer](#github-maintainer)
+    * [Leadership](#leadership)
 
-## Roles and Responsibilities
-
-### Contributor
-Adding value to EarthWorks, but not currently acting in another role. Every role is *at least* a Contributor and must fulfill these responsibilities as well. Responsible for upholding Code of Conduct.
-
-### Developer
-Has changes to submit to EarthWorks either directly to the model or to an external that eventually makes it way to a model. They are responsible for their changes throughout the PR process, it is their duty to follow workflows and recommendations from other collaborators until the PR is merged into the main model repository.
-
-### Reviewer
-Has been engaged in the PR process, typically by the developer. They are concerned with the quality of the changes as it concerns the project. A reviewer is responsible for timely responses, change evaluation (to accept, reject, or modify) , and providing constructive feedback.
-
-### GitHub Maintainer
-May also be a Reviewer of a PR. They are concerned with the Git and GitHub "presence" of EarthWorks repositories. It is their responsibility to maintain a helpful Git history of all repos (including branch structure, tags, descriptions, etc.), maintain a productive and sensible GitHub environment (branches allowed in main repo, Issues triage), collaborating on and creating "support documents" (Code_of_Conduct, Guides, workflows), and provide some user support (if it occurs). Within the context of a PR, the maintainer is responsible for adding the approved changes to the develop branch(es) of the involved repo(s).
-
-### Leadership
-Guides the overall EarthWorks project. They are responsible for forward looking objectives, supporting development, fostering a community (eventually), and communication about the project. They are also responsible for mediating any conflict and having "final say" when a decision is needed.
-
-## Important Concepts
-
-### Repositories and Externals
+## Repositories and Externals
 <!--- Explain the repositories, what externals are, what EW externals are, and how concepts releate --->
 As mentioned the "main model repository" is [EarthWorksOrg/EarthWorks](https://github.com/EarthWorksOrg/EarthWorks). The main purpose of this repo is to collect all of the related "top-level" configurations, certain meta-documents (e.g. LICENSE) for the project, and to provide a list of "externals" with a mechanism to fetch them.
 
 ==? Directory picture ?==
 
-#### Externals
+### Externals
 An **external** in this case refers to a codebase that isn't integrated with the one being considered. For EarthWorks, externals include codebases like ccs_configs, CAM, CAM's externals, and MOSART. Like CESM, we use the `manage_externals/checkout_externals` tool to fetch these dependencies after cloning a fresh copy of the EarthWorks model. In later parts of this guide, any repo that contains an external is an "over-repo" of that external (e.g. CAM is an over-repo of CLUBB).
 
 The externals EarthWorks uses are defined in the Externals.cfg file. A specific version of the external is fetched according to the URL and hash, branch, or tag provided.
 
-#### EarthWorks Externals
+### EarthWorks Externals
 Further, some of these externals have been forked into EarthWorksOrg versions - we call these "EarthWorks externals" or "**EW externals**." These repos were forked so that EarthWorks development can move at its own pace and not be held to the pace and all the practices of the repositories we forked from (i.e. the "upstream" repositories). These forks also allow for the EarthWorks team to pursue our own development that may not be desired in the upstreams.
 
 There are also three EW externals that are wholly unique: [EarthWorksOrg/mpas-framework](https://github.com/EarthWorksOrg/mpas-framework), [EarthWorksOrg/mpas-ocean](https://github.com/EarthWorksOrg/mpas-ocean), and [EarthWorksOrg/mpas-seaice](https://github.com/EarthWorksOrg/mpas-seaice). These EW externals were based on work in the E3SM v2.0 code ==(?)== and have no traditional upstream repositories.
 
 ==? List of EWOrg repos? Pointer to EarthWorksOrg/EarthWorks/repositories page?== 
+
+### Upsteam Synching
+<!--- Define when/why we synch with upstream repos --->
+
+### Branches
+<!--- Explain the branches present in EWOrg Repos --->
 
 ### Tags
 <!--- Explain the tagging schema for EarthWorks, EW externals, and release tags for both --->
@@ -73,6 +61,7 @@ EarthWorks uses annotated tags in each of our repos to While the `checkout_exter
 The overall format of our tags are in an adapted [Semantic Versioning](https://semver.org/) format. They are generally of the form `{pre}{X}.{Y}.{Z}`, where `pre` stands for some repo- or tag-specific prefix, `X` is the major version, `Y` is the minor verion, and `Z` is the patch version. So far, the patch number has been zero-padded to three digits. Example tag: `cam-ew2.1.002`
 
 Also note that in EarthWorks we make a distinction between "development" tags and "release" tags. Development tags almost always occur on the development branches (across EW repos) and are in an adapted [Semantic Versioning](https://semver.org/) format. They are generally of the form `{pre}-ew{X}.{Y}.{Z}`, where `pre` stands for some repo- or tag-specific prefix, `X` is the major version, `Y` is the minor verion, and `Z` is the patch version. So far, the patch number has been zero-padded to three digits. Example tag: `cam-ew2.1.002`. Release tags are similar, only occur on the main branches (across EW repos), and typically fit the format `release-{pre}-ew{X}.{Y}`. The patch number is dropped since most releases should only be for major and minor versions. In exceptional circumstances a "bug fix" or "patch release" may occur and would fit the format `release-{pre}{X}.{Y}.{Z}`.
+
 #### Tags in EarthWorksOrg/EarthWorks
 Development tags in EarthWorks have the prefix set to `ewm-` and it is typically sufficient to provide only a short (even one-line) description of the changes being tagged.
 
@@ -133,7 +122,7 @@ For the EarthWorks model repo, release tags typically look like: `release-ew{X}.
 
 An example of a release tag from an EW external looks like: `release-cam-ew2.1`. Please remember that *all* tags in an EW external must describe the last tag merged from the upstream repo.
 
-## Testing Requirements (Developer)
+## Testing Requirements
 As you develop, you should have been testing exercising your code changes along the way. This is the necessary first step for any change to be submitted.
 
 ### Minimal Testing
@@ -147,6 +136,17 @@ A release or some other changes may require **Verification Testing** (at discret
 - ==... ? Coming Soon==
 
 ## Workflows
+
+### Submit an Issue
+If you notice a problem please open an Issue in the main model repository: [create a new Issue in EWOrg/EW](https://github.com/EarthWorksOrg/EarthWorks/issues/new/choose). We hope that a good Issue contains:
+- A summary line describing the issue and context in brief
+- A description that tries to answer the questions:
+	- What did you observe? What did you expect instead?
+	- What version(s) of EarthWorks (and/or externals) were you using? Were there any local modifications?
+	- What is the exact text of any error messages that seem important?
+	- Does this cause an issue on any [supported system](https://github.com/EarthWorksOrg/EarthWorks/wiki/Earthworks-Supported-Configurations#machines--systems) or within any [supported compset](https://github.com/EarthWorksOrg/EarthWorks/wiki/Earthworks-Supported-Configurations#compsets)?
+
+This should trigger a discussion amongst the EarthWorks team of the problem which results in a decision of whether to address the issue (and hopefully how to address as well). A member of the EarthWorks team will then take on the Issue and will be responsible for working on changes and submitting them by the PR process (see [Changes to submit](https://github.com/EarthWorksOrg/EarthWorks/wiki/Developers-Guide#developer-changes-to-submit)).
 
 ### Changes to submit
 If you have some changes to submit, the zeroth step is figuring out which repository your changes go into. If you are unsure, start talking with other EarthWorks Developers to determine which repository your changes belong in. The rest of this section assumes your changes will go into an EarthWorksOrg fork of the repo, and refers to this repo as `{R}`.
@@ -179,17 +179,6 @@ However, if the answer to the first question is "no," then the process involves:
 See picture which should help determine process.
 <!--- SVG to put with text --->
 
-### Submit an Issue
-If you notice a problem please open an Issue in the main model repository: [create a new Issue in EWOrg/EW](https://github.com/EarthWorksOrg/EarthWorks/issues/new/choose). We hope that a good Issue contains:
-- A summary line describing the issue and context in brief
-- A description that tries to answer the questions:
-	- What did you observe? What did you expect instead?
-	- What version(s) of EarthWorks (and/or externals) were you using? Were there any local modifications?
-	- What is the exact text of any error messages that seem important?
-	- Does this cause an issue on any [supported system](https://github.com/EarthWorksOrg/EarthWorks/wiki/Earthworks-Supported-Configurations#machines--systems) or within any [supported compset](https://github.com/EarthWorksOrg/EarthWorks/wiki/Earthworks-Supported-Configurations#compsets)?
-
-This should trigger a discussion amongst the EarthWorks team of the problem which results in a decision of whether to address the issue (and hopefully how to address as well). A member of the EarthWorks team will then take on the Issue and will be responsible for working on changes and submitting them by the PR process (see [Changes to submit](https://github.com/EarthWorksOrg/EarthWorks/wiki/Developers-Guide#developer-changes-to-submit)).
-
 ### "Run up the chain"
 Maintainer-specific.
 
@@ -208,6 +197,25 @@ See picture
 
 ## Other Concepts
 
-### GitHub
+### Glossary-ish
+<!--- Explain any terms specific to this guide --->
 
-#### GitHub Labels
+### GitHub Labels
+Coming soon...
+
+### Roles and Responsibilities
+
+#### Contributor
+Adding value to EarthWorks, but not currently acting in another role. Every role is *at least* a Contributor and must fulfill these responsibilities as well. Responsible for upholding Code of Conduct.
+
+#### Developer
+Has changes to submit to EarthWorks either directly to the model or to an external that eventually makes it way to a model. They are responsible for their changes throughout the PR process, it is their duty to follow workflows and recommendations from other collaborators until the PR is merged into the main model repository.
+
+#### Reviewer
+Has been engaged in the PR process, typically by the developer. They are concerned with the quality of the changes as it concerns the project. A reviewer is responsible for timely responses, change evaluation (to accept, reject, or modify) , and providing constructive feedback.
+
+#### GitHub Maintainer
+May also be a Reviewer of a PR. They are concerned with the Git and GitHub "presence" of EarthWorks repositories. It is their responsibility to maintain a helpful Git history of all repos (including branch structure, tags, descriptions, etc.), maintain a productive and sensible GitHub environment (branches allowed in main repo, Issues triage), collaborating on and creating "support documents" (Code_of_Conduct, Guides, workflows), and provide some user support (if it occurs). Within the context of a PR, the maintainer is responsible for adding the approved changes to the develop branch(es) of the involved repo(s).
+
+#### Leadership
+Guides the overall EarthWorks project. They are responsible for forward looking objectives, supporting development, fostering a community (eventually), and communication about the project. They are also responsible for mediating any conflict and having "final say" when a decision is needed.
