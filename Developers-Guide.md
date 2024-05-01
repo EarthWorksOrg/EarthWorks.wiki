@@ -34,7 +34,7 @@
 <!--- Explain the repositories, what externals are, what EW externals are, and how concepts releate --->
 As mentioned the "main model repository" is [EarthWorksOrg/EarthWorks](https://github.com/EarthWorksOrg/EarthWorks). The main purpose of this repo is to collect all of the related "top-level" configurations, certain meta-documents (e.g. LICENSE) for the project, and to provide a list of "externals" with a mechanism to fetch them.
 
-==? Directory picture ?==
+<!--- TODO : Picture of directory / repo structure ? --->
 
 ### Externals
 An **external** in this case refers to a codebase that isn't integrated with the one being considered. For EarthWorks, externals include codebases like ccs_configs, CAM, CAM's externals, and MOSART. Like CESM, we use the `manage_externals/checkout_externals` tool to fetch these dependencies after cloning a fresh copy of the EarthWorks model. In later parts of this guide, any repo that contains an external is an "over-repo" of that external (e.g. CAM is an over-repo of CLUBB).
@@ -44,9 +44,9 @@ The externals EarthWorks uses are defined in the Externals.cfg file. A specific 
 ### EarthWorks Externals
 Further, some of these externals have been forked into EarthWorksOrg versions - we call these "EarthWorks externals" or "**EW externals**." These repos were forked so that EarthWorks development can move at its own pace and not be held to the pace and all the practices of the repositories we forked from (i.e. the "upstream" repositories). These forks also allow for the EarthWorks team to pursue our own development that may not be desired in the upstreams.
 
-There are also three EW externals that are wholly unique: [EarthWorksOrg/mpas-framework](https://github.com/EarthWorksOrg/mpas-framework), [EarthWorksOrg/mpas-ocean](https://github.com/EarthWorksOrg/mpas-ocean), and [EarthWorksOrg/mpas-seaice](https://github.com/EarthWorksOrg/mpas-seaice). These EW externals were based on work in the E3SM v2.0 code ==(?)== and have no traditional upstream repositories.
+There are also three EW externals that are wholly unique: [EarthWorksOrg/mpas-framework](https://github.com/EarthWorksOrg/mpas-framework), [EarthWorksOrg/mpas-ocean](https://github.com/EarthWorksOrg/mpas-ocean), and [EarthWorksOrg/mpas-seaice](https://github.com/EarthWorksOrg/mpas-seaice). These EW externals were based on work in the E3SM v2.0 code and have no traditional upstream repositories.
 
-==? List of EWOrg repos? Pointer to EarthWorksOrg/EarthWorks/repositories page?== 
+<!--- TODO : List of EWOrg repos ? --->
 
 ### Upsteam Synching
 <!--- Define when/why we synch with upstream repos --->
@@ -92,7 +92,7 @@ Development tags in EW externals have prefixes according to their repo name and 
 
 Besides the summary and description, the last line of *any* tag in an EW external *must* end with a line that describes the last point in common with the upstream repo. The format for the last line looks like `Last changes from upstream '{UPSTREAM_OWNER/UPSTREAM_NAME}' tag:'{UPSTREAM_TAG}'`. This line can be carried over from the previous tag, unless an "upstream update" is being done. 
 
-? Table of Repo and Prefix here?
+<!--- TODO: Table of Repo and Prefix here ? --->
 
 Example
 ```bash
@@ -123,6 +123,7 @@ For the EarthWorks model repo, release tags typically look like: `release-ew{X}.
 An example of a release tag from an EW external looks like: `release-cam-ew2.1`. Please remember that *all* tags in an EW external must describe the last tag merged from the upstream repo.
 
 ## Testing Requirements
+<!--- Describe what testing we expect of developers --->
 As you develop, you should have been testing exercising your code changes along the way. This is the necessary first step for any change to be submitted.
 
 ### Minimal Testing
@@ -133,7 +134,8 @@ Then, most PRs will require the "Minimal Testing." Minimal Testing includes succ
 
 ### Verification Testing
 A release or some other changes may require **Verification Testing** (at discretion of Reviewer(s) and Leadership). Verification Testing includes:
-- ==... ? Coming Soon==
+
+<!--- TODO: Finish verification testing writeup --->
 
 ## Workflows
 
@@ -177,7 +179,7 @@ However, if the answer to the first question is "no," then the process involves:
 7. once approved, working with the Maintainer to ensure your changes "run up the chain" of repos.
 
 See picture which should help determine process.
-<!--- SVG to put with text --->
+<!--- TODO: SVG to put with text --->
 
 ### "Run up the chain"
 Maintainer-specific.
@@ -189,10 +191,10 @@ Once a PR in an EarthWorks external has been accepted, there should be other rel
 	1. Edit the "over-repo" Externals.cfg to use the new external tag (from the EarthWorksOrg)
 	2. Approve the "over-repo" PR and ensure these steps repeat until the same process is done for the main model repository. 
 
-<!--- Picture of workflow here --->
+<!--- TODO: Picture of workflow here --->
 
 ### Release Workflow
-<!--- Text to explain SVG --->
+<!--- TODO :  Text to explain SVG --->
 See picture
 
 ## Other Concepts
@@ -202,6 +204,8 @@ See picture
 
 ### GitHub Labels
 Coming soon...
+
+<!--- TODO: Fill this in --->
 
 ### Roles and Responsibilities
 
@@ -219,3 +223,4 @@ May also be a Reviewer of a PR. They are concerned with the Git and GitHub "pres
 
 #### Leadership
 Guides the overall EarthWorks project. They are responsible for forward looking objectives, supporting development, fostering a community (eventually), and communication about the project. They are also responsible for mediating any conflict and having "final say" when a decision is needed.
+
