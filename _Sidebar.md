@@ -13,3 +13,7 @@
     * [Configuration setting for Earthwork compsets](https://github.com/EarthWorksOrg/EarthWorks/wiki/Configuration-setting-for-compsets)
     * [Automated Setup, Build, and Run Instructions](https://github.com/EarthWorksOrg/EarthWorks/wiki/Automated-Setup,-Build,-and-Run-Instructions)
 
+***
+
+* [Developers Guide](https://github.com/EarthWorksOrg/EarthWorks/wiki/Developers-Guide)
+

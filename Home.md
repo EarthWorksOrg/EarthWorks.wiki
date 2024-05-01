@@ -18,3 +18,5 @@ Earthworks is a collaborative project between Colorado State University (CSU), N
 
 ***
 
+* [Developers Guide](https://github.com/EarthWorksOrg/EarthWorks/wiki/Developers-Guide)
+
