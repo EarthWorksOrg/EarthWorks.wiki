@@ -175,7 +175,7 @@ Rarely, if your change are only specific to the main model repo, you can just op
 
 Consider this diagram (and/or the following explanation):
 <!--- TODO: SVG to put with text --->
-![Diagram of PR process, see the following instructions](images/Wrkflw_PullRequest-2024-05-01-1006.excali.svg)
+![Diagram of PR process, see the following instructions](images/Wrkflw_PullRequest-2024-05-03-0957.excali.svg)
 
 Otherwise there are two other questions that help guide the process:
 - Is this change EarthWorks-specific?
@@ -207,7 +207,7 @@ Whenever an external has a code change (and because we use tags in `Externals.cf
 
 This diagram below shows the process that this section explains:
 <!--- TODO: SVG to put with text --->
-![Diagram of "run up chain" process, see the following instructions](images/Wrkflw_RunUpChain-2024-05-01-1006.excali.svg)
+![Diagram of "run up chain" process, see the following instructions](images/Wrkflw_RunUpChain-2024-05-03-0943.excali.svg)
 
 Once a PR in an EarthWorks external has been accepted, there should be other related PRs in the over-repo(s) that use the external. Those PRs contain some entry in `Externals.cfg` that has so far pointed to a branch in the developer's fork of the external. It's the maintainer's responsibility to:
 1. Ensure changes are merged to the correct branch in the external (and pushed to GitHub). Typically develop branch of the external.
@@ -223,7 +223,7 @@ As mentioned in [Branches](#branches), releases are how we update our main branc
 
 This diagram attempts to show the process:
 <!--- TODO: SVG to put with text --->
-![Diagram of Release process, see the following instructions](images/Wrkflw_Release-2024-05-01-1006.excali.svg)
+![Diagram of Release process, see the following instructions](images/Wrkflw_Release-2024-05-03-1000.excali.svg)
 
 The release process begins when EarthWorks Leadership identify that a release is needed. This could be for various reasons, but is at least when "enough" development has happened and the EarthWorks team is eager to make the new features accessible to users.
 
