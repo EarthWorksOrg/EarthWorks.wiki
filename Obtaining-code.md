@@ -1,4 +1,3 @@
-# Obtaining the full model code
 Earthworks is released via git and GitHub within the [main model repository](https://github.com/EarthWorksOrg/EarthWorks). Below are the steps to obtain the Earthwork source code:
 
 1. Clone the repository
