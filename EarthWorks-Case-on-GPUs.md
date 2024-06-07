@@ -10,7 +10,7 @@ E.g. to run FHS94 on Derecho with CAM-MPAS on the GPU:
 
 ```bash
 cime/scripts/create_newcase --run-unsupported --driver nuopc --project <PROJECT_KEY> --input-dir /glade/campaign/univ/ucsu0085/inputdata \
---compiler intel --compset FHS94 --res mpasa120_mpasa120 --case /glade/scratch/$USER/test.FHS94.mpasa120.gpu --pecount 64 \
+--compiler intel --compset FHS94 --res mpasa120_mpasa120 --case /glade/derecho/scratch/$USER/test.FHS94.mpasa120.gpu --pecount 64 \
 --ngpus-per-node 4 --gpu-type a100 --gpu-offload openacc
 ```
 
