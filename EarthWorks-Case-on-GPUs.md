@@ -22,7 +22,7 @@ Read all these instructions, especially the **Important NOTE** at the end.
 
 Many compsets in EarthWorks use a simplified set of physics (e.g. FHS94, FKESSLER). When built with GPU flags, only the MPAS-A dycore will run on GPUs in these compsets. There are also GPU-ized physics that are only available within the CAM7 physics package (a.k.a "cam_dev physics") and with some edits to the case configuration.
 
-The GPU version of PUMAS microphysics is included in the `cam_dev` physics package by default. A case like `F2000devEW` that is created with GPU flags in the `create_newcase` statement will have PUMAS and the MPAS-A dycore run on the GPUs.
+The GPU version of PUMAS microphysics is included in the `cam_dev` physics package by default. A case like `F2000devEW` that is created with GPU flags in the `create_newcase` statement will have PUMAS and the MPAS-A dycore run on the GPUs. **NOTE:** This version of PUMAS may be included in the CAM6 physics package (i.e. a case like `QPC6` could also have GPU-ized PUMAS), you can confirm this by profiling the code.
 
 The GPU version of RRTMGP radiation is only available by editing the `CAM_CONFIG_OPTS` before building a case (that was created with GPU flags). This radiation scheme is best combined with cam_dev physics; unexpected behavior may result when trying with other physics packages. After setting up your case, run the command `./xmlchange --append CAM_CONFIG_OPTS=" -rad rrtmgp_gpu"`. In this scenario, a `F2000devEW` compset would be built with MPAS-A dycore, PUMAS, and RRTMGP on the GPU.
 
