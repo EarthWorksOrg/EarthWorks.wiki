@@ -9,8 +9,8 @@ Earthworks is released via git and GitHub within the [main model repository](htt
     - `cd my_earthworks_sandbox; git checkout \<ref\>`
     - Or add `-b \<ref\>` to your `git clone` command
 
-3. Run `checkout_externals`.
-  `./manage_externals/checkout_externals`. The `checkout_externals` script is a package manager that will populate the Earthworks directory with the relevant versions of the required externals (components and other infrastructure).
+3. Checkout_externals. Run:
+  ` ./bin/git-fleximod update`. git-fleximod will populate the Earthworks directory with the relevant versions of the required externals (components and other infrastructure).
 
 --- 
 
