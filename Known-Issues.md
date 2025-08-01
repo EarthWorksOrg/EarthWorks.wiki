@@ -2,4 +2,4 @@ The best first resources for issues are the open ones on our [Issues Page](https
 
 ## Known Issues
 
-NOTE: This information has been rather out of date (from June 2024 and before). There is a planned update for this page as of July 10, 2025.
+NOTE: This information has been rather out of date (from June 2024 and before). There is no planned update for this page as of July 31, 2025.
