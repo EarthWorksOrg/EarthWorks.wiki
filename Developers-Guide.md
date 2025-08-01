@@ -1,3 +1,7 @@
+# Preamble
+
+**NOTE:** Most of this information has not been updated since May of 2024. It can be helpful context for EarthWorks developers, but should be double-checked with those currently working on the project.
+
 # EarthWorks Developers' Guide
 <!--- TODO: add a foreword/intro section? --->
 
