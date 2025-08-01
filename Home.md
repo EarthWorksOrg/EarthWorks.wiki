@@ -1,6 +1,12 @@
 # EarthWorks Wiki & Documentation
 
-Earthworks is a collaborative project between Colorado State University (CSU), National Center for Atmospheric Research (NCAR), and others. Earthworks is based on [cesm2_3_alpha17a](https://github.com/ESCOMP/CESM/tree/cesm2_3_alpha17a).
+**Last update:** 2025 July 31st
+
+**NOTE:** This wiki is very infrequently maintained. It may be best to start with basic CESM guides, then see how GPU configurations are run in CESM, try to use the ESCOMP/CESM:cesm_earthworks branch to get access to MPAS-O and MPAS-SI, and reach out via our [Issues page](https://github.com/EarthWorksOrg/EarthWorks/Issues) for help.
+
+---
+
+Earthworks is a collaborative project between Colorado State University (CSU), National Center for Atmospheric Research (NCAR), and others. Earthworks is based on [cesm3_0_alpha07b](https://github.com/ESCOMP/CESM/tree/cesm2_3_alpha17a).
 
 **Please reach out to us with questions/issues through [GitHub Issues](https://github.com/EarthWorksOrg/EarthWorks/issues)**
 
