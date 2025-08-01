@@ -18,18 +18,7 @@ Where:
 - `--compset <compset_name>` specifies the "component set" to use for the case. This value describes what parts of the earth-system model are used in the case being created (and whether they are "active", "stubs", "data models", etc).
 - `--case </path/to/CASENAME>` gives the case a name. If this is just a name (not a path) the case is created in the current directory. If it is a path the final part of the path will be the case name, and the case directory will be created there.
 - `--pecount <num_cores>` (optional) specifies how many "processor elements" to use for the case (i.e. how many threads and nodes). Depending on what you request, this may be an optional value that will override any default value.
-- `<GPU_FLAGS>` (optional) specifies GPU resources and kinds to use for the case. See [EarthWorks Case on GPUs](https://github.com/EarthWorksOrg/EarthWorks/wiki/EarthWorks-Case-on-GPUs)
 
-## Compset, Grid, and Compiler Combinations
-Please refer to the table below for possible values for other options while creating a case. See [Known Issues](https://github.com/EarthWorksOrg/EarthWorks/wiki/Known-Issues) for noted incompatibilities:
-
-| Option                     | FHS94                                                                      | FKESSLER                                                                   | F2000Climo                                                                 | QPC6                                                                       | Fully Coupled                                                      |
-| -------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| --compset <compset_name>   | FHS94                                                                      | FKESSLER                                                                   | F2000climo                                                                 | QPC6                                                                       | 2000\_CAM60\_CLM50%SP\_MPASSI\_MPASO\_SROF\_SGLC\_SWAV                    |
-| --res <resolution_name>    | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_mpasa120, mpasa060\_mpasa060, mpasa030\_mpasa030, mpasa015\_mpasa015 | mpasa120\_oQU120, mpasa060\_oQU060, mpasa030\_oQU030, mpasa015\_oQU015 |
-| --compiler <compiler_name> | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                                    | nvhpc, intel-oneapi, intel-classic, gnu                            |
-
-**NOTE:** FullyCoupled requires the compset's long\_name when creating a case/test.
 
 # Example case creation
 Here is an example command to create a case (named `test.FHS94.mpasa060.intel`) that will build the FHS94 compset for CPUs-only using the Intel compilers and will run on the 60km MPAS-A grid using 1 node of Derecho.
@@ -44,7 +33,7 @@ cime/scripts/create_newcase --run-unsupported --driver nuopc --project <PROJECT_
 2. If the `create_newcase` command is successful, it will create the case in the specified location (`/glade/scratch/derecho/$USER`). 
 3. Go to the directory where your case was created: `cd /glade/scratch/derecho/$USER/test.FHS94.mpasa060.intel`
 4. You can change the configuration options using the `xmlchange` utility provided by the CIME infrastructure and by editing the `user_nl_${component}` files.
-	- Please refer to our scripts [here](https://github.com/NCAR/Earthworks_scripts) for the complete set of configurations to change before setting up a specific case.
+    - One example is to request GPUs with commands like `./xmlchange OPENACC_GPU_OFFLOAD='TRUE',OVERSUBSCRIBE_GPU='TRUE',NGPUS_PER_NODE='4'`
 5. Run `./case.setup` to setup the case
 6. Run `./case.build` to build the case
 7. And finally `./case.submit` to run the case
